@@ -1,0 +1,8 @@
+node_modules/
+build/
+.env
+.env.*
+.git/
+.gitignore
+*.md
+.DS_Store
